@@ -1,6 +1,6 @@
 # PPC1245
 
-[![Dify 开源贡献 · PR #48246 已合并 · 上游约 163K Stars](assets/dify-particles.gif)](https://github.com/langgenius/dify/pull/48246)
+[![Dify 开源贡献 · PR #48246 已合并 · 上游约 163K Stars](assets/dify-particle-type.gif)](https://github.com/langgenius/dify/pull/48246)
 
 ## 改进 Dify 工作流测试
 
