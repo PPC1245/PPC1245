@@ -1,10 +1,8 @@
 # PPC1245
 
-[![Dify 开源贡献 · 上游约 163K Stars · PR #48246 已合并](assets/dify-163k.gif)](https://github.com/langgenius/dify/pull/48246)
+[![Dify 开源贡献 · PR #48246 已合并 · 上游约 163K Stars](assets/dify-feature.gif)](https://github.com/langgenius/dify/pull/48246)
 
-## 开源贡献 · Dify
-
-**改进工作流测试 · 2026-12-11 合并**
+## 改进 Dify 工作流测试
 
 根据评审反馈，用真实引擎和最小工作流验证运行输出、停止及异常处理。改动由 AI 辅助完成，相关测试文件在本地通过了 78 项测试。
 
